@@ -52,3 +52,9 @@ Indexes are cached outside the repository. The tool does not rewrite source file
 - It does not evaluate Bittensor chain semantics, subnet incentive economics, miner behavior at runtime, or adversarial replay correctness.
 
 This is not a security audit. It does not assess authorization correctness, contract vulnerabilities, cryptography, dependency CVEs, secrets, or runtime behavior. It does not replace the repository's existing tests, threat-model review, dependency review, or live evidence requirements.
+
+## Initial scan baseline — 2026-11-28
+
+The completed scan is [Architecture Audit run #46113607097](https://github.com/rudimentall1/agent-security-subnet/actions/runs/46113607097). The analyzer returned exit code `1` with **2 diagnostics**, both `wide-directory`: `subnet/` (26 entries) and `tests/` (21 entries). These are structural size signals, not confirmed defects.
+
+The JSON report and indexer stderr are available in [artifact 15250169824](https://github.com/rudimentall1/agent-security-subnet/actions/runs/46113607097/artifacts/15250169824), retained for 14 days. No application source was changed and no diagnostic was suppressed. Keep this as a dated snapshot, not as a claim about later commits.
